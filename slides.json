@@ -1,0 +1,984 @@
+[
+  {
+    "id": 1,
+    "title": "Chapter Cover - Ideas That Have Helped Mankind",
+    "isCover": true,
+    "author": "Bertrand Russell",
+    "authorSubtitle": "British Philosopher, Historian & Mathematician (1872-1970)",
+    "description": "Bertrand Arthur William Russell was awarded the Nobel Prize in Literature in 1950 in recognition of his varied and significant writings in which he champions humanitarian ideals and freedom of thought.",
+    "introText": "This chapter explores the key ideas that have helped mankind rise from a rare, animal-like primitive species to a civilized and highly populous society. Russell categorizes these ideas into two types: those contributing to knowledge and technique, and those contributing to morals and politics.",
+    "mcqs": []
+  },
+  {
+    "id": 2,
+    "title": "Bertrand Russell & Nobel Prize",
+    "summary": "This section introduces the author Bertrand Russell, his background, his major works, and the Nobel Prize awarded to him in 1950.",
+    "mcqs": [
+      {
+        "q": "[BSEB 2019A, 2020A] 'Ideas That Have Helped Mankind' is written by ______.",
+        "options": [
+          "Germaine Greer",
+          "Pearl S. Buck",
+          "Shiga Naoya",
+          "Bertrand Russell"
+        ],
+        "ans": 3,
+        "explanation": "'Ideas That Have Helped Mankind' is a famous essay written by the renowned British intellectual Bertrand Russell."
+      },
+      {
+        "q": "[BSEB 2020A, 2019A] Bertrand Russell was awarded Nobel Prize in literature in ______.",
+        "options": [
+          "1956",
+          "1952",
+          "1950",
+          "1953"
+        ],
+        "ans": 2,
+        "explanation": "Bertrand Russell was awarded the Nobel Prize in Literature in 1950 for his varied and significant writings championing humanitarian ideals."
+      },
+      {
+        "q": "[BSEB 2025A] ______ got the Nobel Prize in literature in 1950.",
+        "options": [
+          "Mahatma Gandhi",
+          "Dr. Zakir Hussain",
+          "H. E. Bates",
+          "Bertrand Russell"
+        ],
+        "ans": 3,
+        "explanation": "The Nobel Prize in Literature in 1950 was awarded to Bertrand Russell in recognition of his championship of freedom of thought."
+      },
+      {
+        "q": "[BSEB 2021A] Who wrote the piece, 'Why I am Not a Christian'?",
+        "options": [
+          "Bertrand Russell",
+          "Shiga Naoya",
+          "Dorothy L. Sayers",
+          "Pearl S. Buck"
+        ],
+        "ans": 0,
+        "explanation": "'Why I am Not a Christian' is one of the most famous philosophical essays written by Bertrand Russell."
+      },
+      {
+        "q": "[BSEB 2021A] Bertrand Russell was also a ______.",
+        "options": [
+          "painter",
+          "dramatist",
+          "mathematician",
+          "geologist"
+        ],
+        "ans": 2,
+        "explanation": "Along with being a philosopher and historian, Bertrand Russell was a highly celebrated mathematician, famous for his work 'Principia Mathematica'."
+      },
+      {
+        "q": "[BSEB 2018A] Bertrand Russell was a philosopher and a ______.",
+        "options": [
+          "historian",
+          "scientist",
+          "dramatist",
+          "geologist"
+        ],
+        "ans": 0,
+        "explanation": "Bertrand Russell was a philosopher, historian, mathematician, advocate for social reform, and a prominent rationalist."
+      },
+      {
+        "q": "[BSEB 2022A, 2024A] Bertrand Russell belonged to ______.",
+        "options": [
+          "Germany",
+          "Iceland",
+          "Britain",
+          "Ireland"
+        ],
+        "ans": 2,
+        "explanation": "Bertrand Russell was a British philosopher and rationalist, meaning he belonged to Britain (Great Britain)."
+      },
+      {
+        "q": "Bertrand Russell was born in ______ and died in ______.",
+        "options": [
+          "1872, 1970",
+          "1865, 1960",
+          "1880, 1975",
+          "1850, 1940"
+        ],
+        "ans": 0,
+        "explanation": "Bertrand Arthur William Russell was born in 1872 and passed away in 1970, living a long life of 97 years."
+      },
+      {
+        "q": "Russell's voice carried great ______ because he was one of the world's best-known intellectuals.",
+        "options": [
+          "political power",
+          "moral authority",
+          "military force",
+          "financial wealth"
+        ],
+        "ans": 1,
+        "explanation": "As a highly respected global intellectual, Bertrand Russell's voice carried great moral authority."
+      },
+      {
+        "q": "[BSEB 2017A] Bertrand Russell was a/an ______.",
+        "options": [
+          "Historian",
+          "Mathematician",
+          "Philosopher",
+          "All of the above"
+        ],
+        "ans": 3,
+        "explanation": "Bertrand Russell was a philosopher, historian, mathematician, and social reformer — all of the above is correct."
+      },
+      {
+        "q": "Bertrand Russell was awarded the Nobel Prize for ______.",
+        "options": [
+          "Philosophy",
+          "Literature",
+          "Medicine",
+          "Economics"
+        ],
+        "ans": 1,
+        "explanation": "Russell was awarded the Nobel Prize in Literature (not philosophy) in 1950 for his varied and significant writings."
+      },
+      {
+        "q": "[BSEB 2023A] Bertrand Russell died in ______.",
+        "options": [
+          "1940",
+          "1950",
+          "1960",
+          "1970"
+        ],
+        "ans": 3,
+        "explanation": "Bertrand Russell died in 1970 at the age of 97 in Penrhyndeudraeth, Wales."
+      },
+      {
+        "q": "'Principia Mathematica' was written by ______.",
+        "options": [
+          "Albert Einstein",
+          "Isaac Newton",
+          "Bertrand Russell",
+          "Charles Darwin"
+        ],
+        "ans": 2,
+        "explanation": "'Principia Mathematica' is a three-volume work on the foundations of mathematics written by Bertrand Russell and Alfred North Whitehead."
+      },
+      {
+        "q": "[BSEB 2017A] The essay 'Ideas That Have Helped Mankind' is taken from the book ______.",
+        "options": [
+          "Principia Mathematica",
+          "Unpopular Essays",
+          "Why I am Not a Christian",
+          "The Conquest of Happiness"
+        ],
+        "ans": 1,
+        "explanation": "The essay 'Ideas That Have Helped Mankind' appears in Russell's collection 'Unpopular Essays' published in 1950."
+      },
+      {
+        "q": "[BSEB 2021A] Which of the following is NOT one of Russell's works?",
+        "options": [
+          "The Conquest of Happiness",
+          "Why I am Not a Christian",
+          "Pride and Prejudice",
+          "Principia Mathematica"
+        ],
+        "ans": 2,
+        "explanation": "'Pride and Prejudice' was written by Jane Austen, not Bertrand Russell. All the other options are Russell's famous works."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Conception of Help & Numbers",
+    "summary": "This section covers Russell's initial questions about what counts as a help to mankind, and the most certain aspect of help: numbers.",
+    "mcqs": [
+      {
+        "q": "[BSEB 2018A] According to Russell, the most indubitable (certain) respect in which ideas have helped mankind is ______.",
+        "options": [
+          "happiness",
+          "morals",
+          "numbers",
+          "arts"
+        ],
+        "ans": 2,
+        "explanation": "Russell argues that numbers (population size) is the most indubitable respect in which mankind has been helped, as it shows biological success."
+      },
+      {
+        "q": "There must have been a time when 'Homo sapiens' was a very ______ species.",
+        "options": [
+          "abundant",
+          "rare",
+          "dominant",
+          "aggressive"
+        ],
+        "ans": 1,
+        "explanation": "Before human ideas progressed, Homo sapiens was a very rare species, subsisting precariously in jungles and caves."
+      },
+      {
+        "q": "What was the early biological advantage of human beings that outweighed their lack of agility and physical protection?",
+        "options": [
+          "Physical strength",
+          "Greater intelligence",
+          "Speed of running",
+          "Ability to climb trees"
+        ],
+        "ans": 1,
+        "explanation": "The biological advantage of humans was their greater intelligence, which was cumulative and handed down from generation to generation."
+      },
+      {
+        "q": "The main use to which, throughout the ages, men have put their technical skill has been to ______.",
+        "options": [
+          "increase the total population",
+          "destroy other species",
+          "make life luxury-oriented",
+          "explore space"
+        ],
+        "ans": 0,
+        "explanation": "Russell states that technical skill was primarily used to support and increase the total population over time."
+      },
+      {
+        "q": "Which of the following was NOT a physical disadvantage of human ancestors compared to monkeys?",
+        "options": [
+          "Long infancy",
+          "Lessened agility",
+          "Lack of hirsute (hairy) protection",
+          "Greater size of skull"
+        ],
+        "ans": 3,
+        "explanation": "Long infancy, lessened agility, and lack of hairy protection against cold were physical disadvantages, whereas a larger skull/brain was their advantage."
+      },
+      {
+        "q": "[BSEB 2016A] Survival for homo sapiens was primarily ______.",
+        "options": [
+          "a problem",
+          "very easy",
+          "never a problem",
+          "none of these"
+        ],
+        "ans": 0,
+        "explanation": "Early humans struggled for nourishment and safety. Survival for homo sapiens was primarily a problem due to physical disadvantages."
+      },
+      {
+        "q": "The advantage of the intelligence of human ancestors was that it was ______.",
+        "options": [
+          "limited to individuals",
+          "cumulative and handed down",
+          "only useful in fighting",
+          "decreasing over time"
+        ],
+        "ans": 1,
+        "explanation": "Human intelligence was cumulative — each generation built upon the knowledge of the previous generation, handing down intellectual progress."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Progressing Less Like Animals",
+    "summary": "This section discusses how ideas have helped humans become progressively less like animals in their behavior and skills.",
+    "mcqs": [
+      {
+        "q": "According to the essay, we have become, in certain respects, progressively ______ like animals.",
+        "options": [
+          "more",
+          "exactly",
+          "less",
+          "partially"
+        ],
+        "ans": 2,
+        "explanation": "Bertrand Russell highlights that through ideas and progress, human beings have become progressively less like animals."
+      },
+      {
+        "q": "Human skills are divided into congenital (inborn) and acquired. Which skills play a continually increasing part in human life?",
+        "options": [
+          "Congenital skills",
+          "Acquired skills",
+          "Animal instincts",
+          "Biological reflexes"
+        ],
+        "ans": 1,
+        "explanation": "Acquired skills, which are learned and passed down, play an increasingly dominant role in human life compared to congenital (inborn) skills."
+      },
+      {
+        "q": "In human beings, what is it that increasingly dominates impulsive action?",
+        "options": [
+          "Reflexes",
+          "Forethought and reason",
+          "Anger and fear",
+          "Hunger"
+        ],
+        "ans": 1,
+        "explanation": "Unlike animals whose actions are purely impulsive, human actions are increasingly dominated by forethought, reason, and intellect."
+      },
+      {
+        "q": "Which is a major difference between human and animal skills highlighted in the essay?",
+        "options": [
+          "Animals use acquired skills more",
+          "Humans rely solely on congenital skills",
+          "Acquired skills dominate human life, whereas animals rely on congenital skills",
+          "There is no difference in their skills"
+        ],
+        "ans": 2,
+        "explanation": "Animals survive on inborn instincts (congenital skills), whereas humans continuously build upon learned knowledge (acquired skills)."
+      },
+      {
+        "q": "[BSEB 2019A] What distinguishes human beings from the brutes (animals)?",
+        "options": [
+          "Physical strength",
+          "Intelligence and moral qualities",
+          "Speed and agility",
+          "None of these"
+        ],
+        "ans": 1,
+        "explanation": "Russell emphasizes that intellectual and moral qualities distinguish humans from animals (brutes), not physical traits."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Happiness, Anxiety & Boredom",
+    "summary": "This section examines the cost of human intelligence, comparing human anxiety and boredom with animal suffering.",
+    "mcqs": [
+      {
+        "q": "Birds die of hunger in large numbers during the winter if they are not ______.",
+        "options": [
+          "strong flyers",
+          "birds of passage (migratory)",
+          "predators",
+          "domesticated"
+        ],
+        "ans": 1,
+        "explanation": "During winter, non-migratory birds die of hunger in large numbers because they cannot fly away to warmer regions."
+      },
+      {
+        "q": "Unlike birds, human beings can foresee a ______ and take steps to avoid it.",
+        "options": [
+          "catastrophe",
+          "weather change",
+          "predator",
+          "sunrise"
+        ],
+        "ans": 0,
+        "explanation": "Birds do not remember past winters or foresee a future catastrophe, whereas humans can anticipate and plan for future disasters."
+      },
+      {
+        "q": "Because of our intelligence, humans suffer not only the evils that actually befall us, but also ______.",
+        "options": [
+          "the joys of others",
+          "all the evils our intelligence tells us we have reason to fear",
+          "the physical pains of animals",
+          "nothing extra"
+        ],
+        "ans": 1,
+        "explanation": "Human intelligence brings anxiety; we worry about and fear future catastrophes that may or may not happen."
+      },
+      {
+        "q": "[BSEB 2020A] Human intelligence enabled us to get a greater variety of enjoyment but at the cost of a greater liability to ______.",
+        "options": [
+          "happiness",
+          "boredom",
+          "sleep",
+          "hunger"
+        ],
+        "ans": 1,
+        "explanation": "Russell notes that while humans have access to music, poetry, and sports, our complex minds also make us highly susceptible to boredom."
+      },
+      {
+        "q": "When lions were taken to a movie showing the successful depredations of wild lions, they got ______.",
+        "options": [
+          "immense pleasure",
+          "terrified and ran",
+          "no pleasure at all",
+          "angry at the screen"
+        ],
+        "ans": 2,
+        "explanation": "Animals cannot enjoy abstract representations; the lions got no pleasure from watching the film, unlike human audiences."
+      },
+      {
+        "q": "Which of the following is NOT an enjoyment exclusive to humans mentioned in the text?",
+        "options": [
+          "Music and poetry",
+          "Science and mathematics",
+          "Eating and drinking to survive",
+          "Football and baseball"
+        ],
+        "ans": 2,
+        "explanation": "Eating and drinking for survival is common to all animals, whereas music, poetry, science, and organized sports are unique to humans."
+      },
+      {
+        "q": "[BSEB 2022A] We are able to get a variety of enjoyment due to ______.",
+        "options": [
+          "our intelligence",
+          "our riches",
+          "our physical strength",
+          "none of these"
+        ],
+        "ans": 0,
+        "explanation": "According to Russell, our intelligence is what gives us a variety of enjoyment — music, poetry, science, mathematics, football, etc."
+      },
+      {
+        "q": "Every human death by starvation is preceded by a long period of ______.",
+        "options": [
+          "happiness",
+          "ignorance",
+          "anxiety",
+          "celebration"
+        ],
+        "ans": 2,
+        "explanation": "Unlike animals that don't foresee hunger, every human death by starvation is preceded by a long period of anxiety about future food shortage."
+      },
+      {
+        "q": "Human beings suffer more due to their ______.",
+        "options": [
+          "ignorance",
+          "intelligence",
+          "reluctance",
+          "poverty"
+        ],
+        "ans": 1,
+        "explanation": "Our intelligence allows us to foresee and fear future catastrophes, causing us to suffer more than animals who live only in the present."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Friendly Feelings & Civilization",
+    "summary": "This section investigates whether civilization has made humans more friendly to each other, comparing human society with herds.",
+    "mcqs": [
+      {
+        "q": "Has civilization taught us to be more ______ towards one another?",
+        "options": [
+          "suspicious",
+          "competitive",
+          "friendly",
+          "hostile"
+        ],
+        "ans": 2,
+        "explanation": "Civilization has made humans more friendly and supportive within their community, though hostile to outsiders."
+      },
+      {
+        "q": "Robins (the English species) peck an ______ robin to death, demonstrating animal cruelty.",
+        "options": [
+          "younger",
+          "elderly",
+          "weak",
+          "invading"
+        ],
+        "ans": 1,
+        "explanation": "Unlike humans who care for the aged, robins will peck an old/elderly robin to death once it becomes weak."
+      },
+      {
+        "q": "While animals abandon or kill their elderly, civilized men give an elderly man ______.",
+        "options": [
+          "a hard labor job",
+          "an old-age pension",
+          "no food",
+          "an early burial"
+        ],
+        "ans": 1,
+        "explanation": "Civilized society supports its elderly members by giving them pensions and care, showing moral progress."
+      },
+      {
+        "q": "[BSEB 2023A] According to the essay, within the herd we are more friendly to each other, but to those outside the herd we are as ______ as any animal.",
+        "options": [
+          "ferocious",
+          "gentle",
+          "indifferent",
+          "helpful"
+        ],
+        "ans": 0,
+        "explanation": "Russell points out that our friendliness is limited to our group (herd), while we remain ferocious and hostile towards outside groups."
+      },
+      {
+        "q": "Ideas that have helped mankind are broadly divided into ______ kinds.",
+        "options": [
+          "four",
+          "three",
+          "two",
+          "five"
+        ],
+        "ans": 2,
+        "explanation": "Ideas are divided into two kinds: (1) those contributing to knowledge and technique, and (2) those contributing to morals and politics."
+      },
+      {
+        "q": "[BSEB 2024A] We are more friendly ______.",
+        "options": [
+          "within the herd",
+          "outside the herd",
+          "everywhere",
+          "nowhere"
+        ],
+        "ans": 0,
+        "explanation": "Russell argues that humans are friendly only within their own group (herd), but hostile to those outside it."
+      },
+      {
+        "q": "The two broad categories of ideas that have helped mankind are ______.",
+        "options": [
+          "Knowledge & Art",
+          "Knowledge & Technique, and Morals & Politics",
+          "Music & Art",
+          "Science & Religion"
+        ],
+        "ans": 1,
+        "explanation": "Russell divides the ideas that helped mankind into two categories: (1) Knowledge & Technique, and (2) Morals & Politics."
+      },
+      {
+        "q": "Which example does Russell use to show that animals can be cruel to their own elderly?",
+        "options": [
+          "Lions abandoning old members",
+          "Robins pecking elderly robins to death",
+          "Wolves driving away the weak",
+          "Elephants leaving the herd"
+        ],
+        "ans": 1,
+        "explanation": "Russell specifically mentions how English robins peck an elderly robin to death to illustrate the cruelty of animal behavior towards their aged."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Prehistoric Steps: Language, Fire & Taming",
+    "summary": "This section covers the great prehistoric steps in knowledge and technique, specifically language, fire, and the taming of domestic animals.",
+    "mcqs": [
+      {
+        "q": "[BSEB 2023A] The taming of ______ animals made life much pleasant.",
+        "options": [
+          "wild",
+          "weak",
+          "robust",
+          "domestic"
+        ],
+        "ans": 3,
+        "explanation": "Taming domestic animals provided immense stability and comfort, making prehistoric life much pleasanter."
+      },
+      {
+        "q": "The taming of domestic animals especially the ______ must have made life much pleasanter.",
+        "options": [
+          "cow and the sheep",
+          "lion and the tiger",
+          "dog and the cat",
+          "horse and the camel"
+        ],
+        "ans": 0,
+        "explanation": "The text specifically mentions 'the cow and the sheep' as primary domestic animals that made early life pleasanter and safer."
+      },
+      {
+        "q": "According to anthropologists, early tribes tamed domestic animals because they ______ them.",
+        "options": [
+          "feared",
+          "hated",
+          "worshipped",
+          "hunted"
+        ],
+        "ans": 2,
+        "explanation": "A theory suggests that animals like the cow and sheep were tamed because they were sacred and worshipped by the tribes."
+      },
+      {
+        "q": "The tribes that worshipped lions and crocodiles ______.",
+        "options": [
+          "prospered greatly",
+          "became civilized",
+          "died out",
+          "migrated to Europe"
+        ],
+        "ans": 2,
+        "explanation": "Tribes worshipping dangerous predators (lions, crocodiles) eventually died out, whereas those worshipping useful animals prospered."
+      },
+      {
+        "q": "Which great prehistoric step began very gradually, and we do not know at what stage it started?",
+        "options": [
+          "Agriculture",
+          "Language",
+          "Writing",
+          "Metallurgy"
+        ],
+        "ans": 1,
+        "explanation": "Language was one of the most important yet difficult steps, taken before history, and it developed very slowly and gradually."
+      },
+      {
+        "q": "In the beginning, what was the utilization of fire chiefly used for?",
+        "options": [
+          "To melt metals",
+          "To cook vegetable soup",
+          "To keep away wild beasts while ancestors slept",
+          "To light up cities"
+        ],
+        "ans": 2,
+        "explanation": "Initially, fire was used for security—to keep dangerous wild predators away during the night while humans slept."
+      },
+      {
+        "q": "The discovery of fire later accidentally led to the long history of ______.",
+        "options": [
+          "metallurgy",
+          "cookery",
+          "pottery",
+          "agriculture"
+        ],
+        "ans": 1,
+        "explanation": "Fire was used to warm meat, which accidentally tasted much better, thereby initiating the long history of cookery."
+      },
+      {
+        "q": "[BSEB 2019A] After language, the second most important thing which helped mankind was ______.",
+        "options": [
+          "gold",
+          "silver",
+          "fire",
+          "none of these"
+        ],
+        "ans": 2,
+        "explanation": "After language, fire was the second most important invention that helped mankind by providing warmth, safety, and cooking."
+      },
+      {
+        "q": "Utilization of ______ became a milestone in human progress.",
+        "options": [
+          "fire",
+          "agriculture",
+          "writing",
+          "wheels"
+        ],
+        "ans": 0,
+        "explanation": "The utilization of fire was a great milestone in human progress — it provided warmth, safety from predators, and eventually cooking."
+      },
+      {
+        "q": "Language is important because through it ______.",
+        "options": [
+          "people can sing songs",
+          "knowledge was transmitted from generation to generation",
+          "animals can be tamed",
+          "fire can be discovered"
+        ],
+        "ans": 1,
+        "explanation": "Language enabled knowledge to be transmitted orally from generation to generation, making human progress cumulative."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Agriculture & Writing",
+    "summary": "This section covers the final prehistoric revolutions: agriculture and the art of writing, which paved the way for recorded history.",
+    "mcqs": [
+      {
+        "q": "[BSEB 2022A, 2023A] Even more important than the domestication of animals was the invention of ______.",
+        "options": [
+          "reading",
+          "writing",
+          "agriculture",
+          "religion"
+        ],
+        "ans": 2,
+        "explanation": "Invention of agriculture was a massive milestone, providing steady food, although it introduced blood-thirsty religious practices."
+      },
+      {
+        "q": "[BSEB 2024A] The last of the great prehistoric inventions was the art of ______.",
+        "options": [
+          "fighting",
+          "cooking",
+          "writing",
+          "hunting"
+        ],
+        "ans": 2,
+        "explanation": "Writing was the final major prehistoric invention, which directly enabled the recording of history."
+      },
+      {
+        "q": "[BSEB 2025A] The last of the pre-historic invention was ______.",
+        "options": [
+          "hunting",
+          "cooking",
+          "writing",
+          "taming"
+        ],
+        "ans": 2,
+        "explanation": "The art of writing is historically recognized as the last great invention of the prehistoric era."
+      },
+      {
+        "q": "Early agriculture introduced blood-thirsty fertility rites into religion that involved ______.",
+        "options": [
+          "animal hunting",
+          "human sacrifice and cannibalism",
+          "singing and dancing",
+          "vegetable donation"
+        ],
+        "ans": 1,
+        "explanation": "Agricultural fertility rites were gruesome, involving human sacrifice and cannibalism to appease ancient earth gods."
+      },
+      {
+        "q": "Which ancient god of fertility is mentioned in the text whose worship required feeding on the blood of children?",
+        "options": [
+          "Zeus",
+          "Moloch",
+          "Apollo",
+          "Odin"
+        ],
+        "ans": 1,
+        "explanation": "The text mentions 'Moloch', a deity whose worship was associated with child sacrifice and blood rites."
+      },
+      {
+        "q": "During the early industrialism in Manchester, six-year-old children were kept working ______ hours a day.",
+        "options": [
+          "two to four",
+          "six to eight",
+          "twelve to fourteen",
+          "eighteen to twenty"
+        ],
+        "ans": 2,
+        "explanation": "Evangelicals of Manchester permitted six-year-old children to work brutal shifts of 12 to 14 hours a day in factories."
+      },
+      {
+        "q": "The art of writing was indeed a ______ of history.",
+        "options": [
+          "prerequisite",
+          "conclusion",
+          "barrier",
+          "product"
+        ],
+        "ans": 0,
+        "explanation": "Without writing, history could not be recorded; thus, the art of writing was a prerequisite (requirement) of history."
+      },
+      {
+        "q": "Writing developed gradually from pictures to syllable writing and then to the alphabet. In which country was the last step (alphabet) never taken?",
+        "options": [
+          "India",
+          "Egypt",
+          "China",
+          "Greece"
+        ],
+        "ans": 2,
+        "explanation": "Russell points out that in China, the final step to the phonetic alphabet was never taken; they retained symbolic character writing."
+      },
+      {
+        "q": "______ would not help the corn to grow unless he was allowed to feast on the blood of children.",
+        "options": [
+          "A tribal god",
+          "Moloch",
+          "An ancient king",
+          "None of these"
+        ],
+        "ans": 1,
+        "explanation": "Moloch was an ancient fertility deity whose worship required blood sacrifice of children — he would not 'help the corn grow' without it."
+      },
+      {
+        "q": "The correct chronological order of prehistoric inventions mentioned in the essay is ______.",
+        "options": [
+          "Language → Fire → Taming of animals → Agriculture → Writing",
+          "Fire → Language → Agriculture → Writing → Taming of animals",
+          "Writing → Agriculture → Fire → Language → Taming of animals",
+          "Agriculture → Language → Fire → Writing → Taming of animals"
+        ],
+        "ans": 0,
+        "explanation": "Russell lists the prehistoric inventions in this order: Language, Fire, Taming of domestic animals, Agriculture, and finally Writing."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Ideas of Knowledge & Technique vs. Morals & Politics",
+    "summary": "This section explores the detailed distinction between the two categories of ideas and how they shaped human progress differently.",
+    "mcqs": [
+      {
+        "q": "According to Russell, ideas contributing to 'knowledge and technique' include ______.",
+        "options": [
+          "democracy and justice",
+          "fire, language, agriculture, and writing",
+          "morality and religion",
+          "old-age pensions"
+        ],
+        "ans": 1,
+        "explanation": "Fire, language, agriculture, and writing fall under the category of 'knowledge and technique' — practical ideas that improved survival."
+      },
+      {
+        "q": "Ideas contributing to 'morals and politics' relate to ______.",
+        "options": [
+          "scientific discoveries",
+          "how humans treat each other in society",
+          "animal domestication",
+          "metallurgy and cookery"
+        ],
+        "ans": 1,
+        "explanation": "Morals and politics relate to how humans behave towards each other — concepts like compassion, justice, and governance."
+      },
+      {
+        "q": "Russell argues that ideas of morals and politics have made humans ______.",
+        "options": [
+          "completely peaceful",
+          "more friendly within the herd but ferocious to outsiders",
+          "exactly like animals",
+          "totally unaffected"
+        ],
+        "ans": 1,
+        "explanation": "Moral ideas made humans friendly within their group (herd) but they remain ferocious towards those outside their group."
+      },
+      {
+        "q": "[BSEB 2020A] 'Ideas That Have Helped Mankind' is about ______.",
+        "options": [
+          "how animals evolved",
+          "how ideas helped mankind progress from primitive to civilized",
+          "the history of Britain",
+          "modern technology"
+        ],
+        "ans": 1,
+        "explanation": "The essay is about how various ideas (both technical and moral) helped mankind progress from a primitive, animal-like state to a civilized society."
+      },
+      {
+        "q": "Russell says that without ideas related to knowledge and technique, mankind would still be ______.",
+        "options": [
+          "a great civilization",
+          "a rare and endangered species",
+          "the dominant species",
+          "peaceful and happy"
+        ],
+        "ans": 1,
+        "explanation": "Without the ideas of knowledge and technique, mankind would have remained a rare species, struggling precariously for survival."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Human Nature, War & The Cost of Progress",
+    "summary": "This section covers the darker side of human progress — how the same intelligence that helped mankind also led to war, cruelty, and exploitation.",
+    "mcqs": [
+      {
+        "q": "Russell suggests that moral progress is ______ compared to technical progress.",
+        "options": [
+          "much faster",
+          "equal",
+          "slower and more uncertain",
+          "completely absent"
+        ],
+        "ans": 2,
+        "explanation": "Russell implies that while technical progress (fire, writing) has been steady, moral progress (being kind to outsiders) has been slower and uncertain."
+      },
+      {
+        "q": "The Evangelicals in Manchester are mentioned in the essay because they ______.",
+        "options": [
+          "helped poor children get education",
+          "allowed child labor of 12-14 hours a day",
+          "invented new machines",
+          "opposed industrialization"
+        ],
+        "ans": 1,
+        "explanation": "Russell mentions the Manchester Evangelicals as an example of moral failure — they permitted cruel child labor despite their religious beliefs."
+      },
+      {
+        "q": "According to Russell, religion sometimes introduced ______ practices despite aiming for good.",
+        "options": [
+          "scientific",
+          "blood-thirsty and harmful",
+          "peaceful",
+          "democratic"
+        ],
+        "ans": 1,
+        "explanation": "Russell notes that agriculture-related religion introduced blood-thirsty fertility rites involving human sacrifice and cannibalism."
+      },
+      {
+        "q": "Russell's overall view of human progress can be described as ______.",
+        "options": [
+          "purely optimistic",
+          "purely pessimistic",
+          "balanced — acknowledging both progress and its costs",
+          "indifferent"
+        ],
+        "ans": 2,
+        "explanation": "Russell takes a balanced view — he acknowledges tremendous progress in knowledge and technique, but also notes the moral failures and costs of civilization."
+      },
+      {
+        "q": "According to Russell, the main problem with human civilization is that ______.",
+        "options": [
+          "we have too much technology",
+          "we are friendly only within our herd but hostile to outsiders",
+          "animals are smarter than us",
+          "we have forgotten how to use fire"
+        ],
+        "ans": 1,
+        "explanation": "Russell's central criticism is that our moral progress hasn't matched our technical progress — we remain tribal and hostile to 'outsiders'."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Additional Previous Year & Important Questions",
+    "summary": "This section contains additional important questions frequently asked in Bihar Board examinations across multiple years.",
+    "mcqs": [
+      {
+        "q": "Russell mentions that early man lived in ______ and ______.",
+        "options": [
+          "cities and towns",
+          "jungles and caves",
+          "palaces and forts",
+          "ships and boats"
+        ],
+        "ans": 1,
+        "explanation": "Before civilization, early humans lived precariously in jungles and caves, struggling for survival against wild animals and natural forces."
+      },
+      {
+        "q": "[BSEB 2018A] Which of the following is a congenital (inborn) skill?",
+        "options": [
+          "Reading and writing",
+          "Playing musical instruments",
+          "Sucking milk as a baby",
+          "Driving a car"
+        ],
+        "ans": 2,
+        "explanation": "Congenital skills are inborn abilities (like a baby sucking milk). Reading, playing instruments, and driving are all acquired skills."
+      },
+      {
+        "q": "[BSEB 2024A] According to Russell, human progress depends on ______.",
+        "options": [
+          "physical strength alone",
+          "intelligence and acquired knowledge",
+          "luck and fortune",
+          "animal instincts"
+        ],
+        "ans": 1,
+        "explanation": "Russell emphasizes that human progress depends on intelligence and the ability to acquire, accumulate, and transmit knowledge."
+      },
+      {
+        "q": "The word 'indubitable' used in the essay means ______.",
+        "options": [
+          "doubtful",
+          "uncertain",
+          "beyond doubt / certain",
+          "impossible"
+        ],
+        "ans": 2,
+        "explanation": "'Indubitable' means 'impossible to doubt' or 'certain.' Russell says numbers are the most indubitable measure of progress."
+      },
+      {
+        "q": "According to Russell, the animal that feels boredom the least is ______.",
+        "options": [
+          "human beings",
+          "dogs",
+          "animals in general",
+          "apes"
+        ],
+        "ans": 2,
+        "explanation": "Russell notes that animals rarely experience boredom because they lack the complex mental processes that make humans prone to it."
+      },
+      {
+        "q": "The word 'depredations' as used in the essay refers to ______.",
+        "options": [
+          "peaceful actions",
+          "acts of plundering and destruction",
+          "musical performances",
+          "cooking methods"
+        ],
+        "ans": 1,
+        "explanation": "'Depredations' means acts of attacking, plundering, or destroying — used to describe the wild lions shown in the movie."
+      },
+      {
+        "q": "[BSEB 2025A] Russell's essay argues that the key to human survival was ______.",
+        "options": [
+          "physical size",
+          "sharp claws and teeth",
+          "greater intelligence",
+          "ability to swim"
+        ],
+        "ans": 2,
+        "explanation": "Russell repeatedly emphasizes that greater intelligence was the key advantage that helped human beings survive despite physical disadvantages."
+      },
+      {
+        "q": "The word 'hirsute' as used in the essay means ______.",
+        "options": [
+          "intelligent",
+          "hairy",
+          "strong",
+          "aggressive"
+        ],
+        "ans": 1,
+        "explanation": "'Hirsute' means hairy. Russell mentions that early humans lacked 'hirsute' (hairy) protection against cold — a physical disadvantage."
+      }
+    ]
+  }
+]
